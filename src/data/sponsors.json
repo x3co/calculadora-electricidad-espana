@@ -1,0 +1,72 @@
+{
+  "_comentario": "Configuración de espacios publicitarios y partners. Edita este archivo para gestionar la monetización. Todo el contenido aquí definido se marca visualmente como 'Patrocinado' / 'Publicidad' para cumplir la normativa de publicidad (Ley 34/2002 LSSI y Ley General de Publicidad).",
+  "_posiciones": {
+    "banner": "Banner superior tipo 'Patrocinado por'.",
+    "comparador": "IDs de comercializadoras (de tarifas.json) destacadas como partner dentro del ranking con badge.",
+    "sidebar": "Tarjetas de patrocinador en la columna lateral / sección inferior."
+  },
+  "banner": {
+    "activo": true,
+    "patrocinador": "Octopus Energy",
+    "mensaje": "Cambia hoy y llévate 50€ de regalo en tu primera factura.",
+    "logo": "🐙",
+    "color": "#ff66c4",
+    "enlace": "https://octopusenergy.es/",
+    "etiqueta": "Patrocinado"
+  },
+  "partnersDestacados": [
+    {
+      "id": "octopus",
+      "badge": "Recomendado",
+      "color": "#ff66c4",
+      "mensaje": "Energía 100% renovable y atención 5★.",
+      "enlace": "https://octopusenergy.es/"
+    },
+    {
+      "id": "totalenergies",
+      "badge": "Oferta",
+      "color": "#e2231a",
+      "mensaje": "Precio fijo garantizado 12 meses.",
+      "enlace": "https://www.totalenergies.es/"
+    },
+    {
+      "id": "repsol",
+      "badge": "Oferta",
+      "color": "#ff5a00",
+      "mensaje": "Descuento en carburante por ser cliente de luz.",
+      "enlace": "https://www.repsol.es/"
+    }
+  ],
+  "sidebar": [
+    {
+      "id": "sponsor-solar",
+      "nombre": "SolarTech Hogar",
+      "logo": "☀️",
+      "color": "#f59e0b",
+      "mensaje": "Instala placas solares y ahorra hasta un 70% en tu factura.",
+      "cta": "Pedir estudio gratis",
+      "enlace": "https://example.com/solar",
+      "etiqueta": "Publicidad"
+    },
+    {
+      "id": "sponsor-domotica",
+      "nombre": "SmartCasa",
+      "logo": "🏠",
+      "color": "#3b82f6",
+      "mensaje": "Enchufes inteligentes para programar tus electrodomésticos en horas valle.",
+      "cta": "Ver productos",
+      "enlace": "https://example.com/domotica",
+      "etiqueta": "Publicidad"
+    },
+    {
+      "id": "sponsor-vehiculo",
+      "nombre": "EVCharge",
+      "logo": "🔌",
+      "color": "#1ab362",
+      "mensaje": "Punto de recarga para tu coche eléctrico con instalación incluida.",
+      "cta": "Más info",
+      "enlace": "https://example.com/ev",
+      "etiqueta": "Publicidad"
+    }
+  ]
+}
